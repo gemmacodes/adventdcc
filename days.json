@@ -43,7 +43,7 @@
       "day": 2,
       "floor": "Piso 2 · La taberna de los deshidratados",
       "title": "Alquimia de dudosa graduación",
-      "message": "El control de tránsito anuncia la conexión *Corea del Sur → Barcelona*. Parece que serás devuelto a Barcelona y el Sistema ya ha abierto una investigación sobre la cantidad de dignidad que cabe en el equipaje de mano (adivina). Más te vale estar preparado.\n\n>> Diseña una bebida ficticia de supervivencia al regreso: nombre, ingredientes y un efecto secundario ridículo. El tinto de verano se admite como sustancia legendaria, pero no vale por sí solo. El alcohol es opcional.\n\n>> Producción solicita además un adelanto del talento que llevarás a la expedición rural: un número estelar, real o completamente inútil. Tararear sin darte cuenta, explicar un dato sin ningún tipo de contexto o hacer magia cutre son disciplinas reconocidas. Escribe una frase; la ejecución debe producirse ante el clan (y la audiencia).\n\n~«¡El diablo!» cuenta como cierre dramático. No como talento. Hemos tenido que aclararlo.~\n\n~Hidratarse es bueno. Descansar tiene prioridad. Los espacios seguros designados - dragon's lair, pussies' land -  serán accesibles a tu llegada.~",
+      "message": "El control de tránsito anuncia la conexión *Corea del Sur → Barcelona*. Parece que serás devuelto a Barcelona y el Sistema ya ha abierto una investigación sobre la cantidad de dignidad que cabe en el equipaje de mano (adivina). Más te vale estar preparado.\n\n>> Diseña una bebida ficticia de supervivencia al regreso: nombre, ingredientes y un efecto secundario ridículo. El tinto de verano o el lemon sour se admiten como sustancia legendaria, pero no valen por sí solo. El alcohol es opcional.\n\nProducción solicita además un adelanto del talento que necesitarás en próximos pisos (si llegas, claro): un número estelar, real o completamente inútil. Tararear sin darte cuenta, explicar un dato sin ningún tipo de contexto o hacer magia cutre son disciplinas reconocidas. Escribe una frase; la ejecución debe producirse ante la audiencia.\n\n~«Chillar ¡El diablo!» cuenta como cierre dramático. No como talento. Hemos tenido que aclararlo.~\n\n~Hidratarse es bueno. Descansar tiene prioridad. Los espacios seguros designados - dragon's lair, pussies' land -  serán accesibles a tu llegada.~",
       "mission": {
         "type": "form",
         "fields": [
@@ -65,7 +65,7 @@
       "day": 3,
       "floor": "Piso 3 · La comisaría de asuntos chiquitos",
       "title": "Expediente 003: sospechosos sin nombre",
-      "message": "La mazmorra catalana te recibe con denuncias por cargadores desaparecidos, pulgares mordidos y una cucaracha del Born que ha solicitado asilo político. El jet lag no figura como atenuante, aunque debería.\n\nEsta mañana se han capturado tres chiquitos sospechosos, y se ha organizado una rueda de reconocimiento. El Sistema no sabe cómo se llaman - ellos tampoco.\n\n*El de la boca grande:* «Yo no he sido.»\n\n*El de los dientes:* «Ha sido el de la boca grande.»\n\n*El de los ojos raros:* «Yo no he sido, y el de los dientes miente.»\n\nEl inspector jefe aclara que el culpable miente siempre y los inocentes dicen la verdad, aunque les dé exactamente igual.\n\n>> Señala al culpable. Si fallas, la rueda de reconocimiento te la haremos a ti.",
+      "message": "La mazmorra catalana te recibe con denuncias por cargadores desaparecidos, pulgares mordidos y una cucaracha del Born que ha solicitado asilo político. El jet lag no figura como atenuante, aunque debería.\n\nEsta mañana se han capturado tres chiquitos sospechosos, y se ha organizado una rueda de reconocimiento. El Sistema no sabe cómo se llaman - ellos tampoco. Además, esta mañana ha desaparecido de la caja fuerte el *Sello de la mazmorra*, partido en cuatro piezas. Uno de los tres sabe dónde está la primera.\n\n*El de la boca grande:* «Yo no he sido.»\n\n*El de los dientes:* «Ha sido el de la boca grande.»\n\n*El de los ojos raros:* «Yo no he sido, y el de los dientes miente.»\n\nEl inspector jefe aclara que el culpable miente siempre y los inocentes dicen la verdad, aunque les dé exactamente igual.\n\n>> Señala al culpable. Si fallas, la rueda de reconocimiento te la haremos a ti.\n\n~Un testigo asegura haber visto a un conejo con un dango merodeando por la comisaría. Nadie ha podido confirmarlo. Nadie quiere preguntarle qué hacía.~",
       "mission": {
         "type": "choice",
         "answer": "chispa",
@@ -98,7 +98,7 @@
         "success": "El pato de goma te ha dado un diez, con un chirrido inequívoco. Los otros jueces están negociando cómo superar esa crítica.\n\nFRAGMENTO DE CONTRASEÑA 3/12: L"
       },
       "reward": {
-        "name": "Trofeo de dudoso prestigio ",
+        "name": "Trofeo de dudoso prestigio",
         "gold": 100,
         "attributes": { "charm": 1 },
         "title": "Artista de dudosa utilidad",
@@ -158,7 +158,7 @@
       "day": 7,
       "floor": "Piso 7 · El portal de decisiones cuestionables",
       "title": "Tres contratos. Ninguna buena idea.",
-      "message": "La delegación rural del Sistema ha colocado tres portales junto a una impresora de contratos. Un chiquito asegura que elegir el portal equivocado afecta al tu destino (y cada día el de más gente). Está mintiendo: solo quiere una comisión.\n\nEl clan puede emitir opiniones, pero la firma es tuya. No hay que votar, organizar una actividad ni atravesar nada que no sea esta pantalla.\n\n>> Elige un sello. Tendrá una consecuencia pequeña en la Bolsa de los Chiquitólares del piso 16, si consigues alcanzarlo. Oopsie!\n\n~La elección es libre. El departamento de consecuencias lleva toda la mañana riéndose.~",
+      "message": "La delegación rural del Sistema ha colocado tres portales junto a una impresora de contratos. Un bambi de Nara asegura que elegir el portal equivocado afecta a tu destino (y cada día el de más gente). Está mintiendo: solo quiere una comisión (aka galleta).\n\nEl clan puede emitir opiniones, pero la firma es tuya. No hay que votar, organizar una actividad ni atravesar nada que no sea esta pantalla.\n\n>> Elige un sello. Tendrá una consecuencia pequeña en la Bolsa de los Chiquitólares del piso 16, si consigues alcanzarlo. Oopsie!\n\n~La elección es libre. El departamento de consecuencias lleva toda la mañana riéndose.~",
       "mission": {
         "type": "choice",
         "options": [
@@ -186,17 +186,17 @@
       "day": 8,
       "floor": "Piso 8 · El supermercado del apocalipsis",
       "title": "Los treats exigen un trato digno",
-      "message": "Último día de la expedición rural. El clan ya prepara la retirada mientras una bolsa de patatas exige vacaciones pagadas y un caramelo funda un sindicato.\n\nEl Sistema revisa las provisiones para el traslado a la mazmorra catalana. Tu cargamento es una ración pequeña, no la solución al hambre interdimensional. Si el sobre 8 se quedó atrás, puedes recogerlo al volver.\n\nHay tres lotes distintos (las patatas, el caramelo y los treats) y tres aspirantes (el vigilante, la cocinera y el dormilón). Cada uno se queda con un solo lote. El Sistema ha registrado dos quejas:\n\n*El vigilante no se queda ni el caramelo ni los treats.*\n\n*La cocinera no se queda el caramelo.*\n\n>> ¿A quién le toca el lote de treats?",
+      "message": "Último día del arco rural. El clan ya prepara la retirada mientras una bolsa de patatas exige vacaciones pagadas y un caramelo funda un sindicato.\n\nEl Sistema revisa las provisiones para el traslado a la mazmorra catalana. Tu cargamento es una ración pequeña, no la solución al hambre interdimensional. Si el sobre 8 se quedó atrás, puedes recogerlo al volver.\n\nHay tres lotes distintos (las patatas, el caramelo y los treats) y tres aspirantes (el vigilante, el cocinero y el dormilón). Cada uno se queda con un solo lote. El Sistema ha registrado dos quejas:\n\n*El vigilante no se queda ni el caramelo ni los treats.*\n\n*El cocinero no se queda el caramelo.*\n\n>> ¿A quién le toca el lote de treats?",
       "mission": {
         "type": "choice",
         "answer": "cook",
         "options": [
           { "id": "guard", "label": "Al vigilante" },
-          { "id": "cook", "label": "A la cocinera" },
+          { "id": "cook", "label": "Al cocinero" },
           { "id": "sleeper", "label": "Al dormilón" }
         ],
         "hints": ["El vigilante solo puede quedarse con un lote. ¿Cuál?"],
-        "success": "Reparto aprobado: el vigilante recibe las patatas, el dormilón el caramelo y la cocinera los treats. El sindicato del caramelo se declara satisfecho. Protocolo de supervivencia archivado.\n\nFRAGMENTO DE CONTRASEÑA 5/12: Z"
+        "success": "Reparto aprobado: el vigilante recibe las patatas, el dormilón el caramelo y el cocinero los treats. El sindicato del caramelo se declara satisfecho. Protocolo de supervivencia archivado.\n\nFRAGMENTO DE CONTRASEÑA 5/12: Z"
       },
       "reward": {
         "name": "Ración de emergencia",
@@ -209,20 +209,20 @@
       "day": 9,
       "floor": "Piso 9 · El centro de reinserción de chiquitos",
       "title": "El acusado ya ha vendido su celda",
-      "message": "De vuelta a la mazmorra catalana, el Sistema te entrega el primer asunto pendiente: un chiquito ha intentado legalizar su propia fuga mientras tú estabas por ahí, de parranda.\n\nLos permisos de fuga aparecen sellados. Se sospecha de tres chiquitos y han declarado tres testigos. El Sistema avisa de que exactamente uno de los tres miente.\n\n*El de la boca grande:* «Fue el de los dientes.»\n\n*El de los dientes:* «Fue el de los ojos raros.»\n\n*El de los ojos raros:* «El de los dientes miente.»\n\n>> Dicta sentencia: ¿quién selló los permisos de fuga? Al condenarlo registrarás la carta de Chiquito, representante de esta especie de incidentes administrativos. El acusado presenta como atenuante que «lo volvería a hacer mejor».",
+      "message": "De vuelta a la mazmorra catalana, el Sistema te entrega el primer asunto pendiente: un chiquito ha intentado legalizar su propia fuga mientras tú estabas por ahí, de parranda.\n\nLos permisos de fuga aparecen sellados. Se sospecha de tres individuos y han declarado tres testigos. El tercero ya no es el de los ojos raros: lo ha sustituido un recién llegado, *el conejo del dango*, una criatura de aspecto sucúbico que sostiene un dango japonés con una sonrisa que nadie ha pedido. El Sistema avisa de que exactamente uno de los tres miente.\n\n*El de la boca grande:* «Fue el de los dientes.»\n\n*El de los dientes:* «Fue el de los ojos raros.»\n\n*El conejo del dango:* «El de los dientes miente.» ~Lo dice acariciando el dango. Los agentes han preferido no mirar.~\n\n>> Dicta sentencia: ¿quién selló los permisos de fuga? Al condenarlo registrarás la carta de Chiquito, representante de esta especie de incidentes administrativos. El acusado presenta como atenuante que «lo volvería a hacer mejor».",
       "mission": {
         "type": "choice",
         "answer": "teeth",
         "options": [
           { "id": "mouth", "label": "El de la boca grande" },
           { "id": "teeth", "label": "El de los dientes" },
-          { "id": "eyes", "label": "El de los ojos raros" }
+          { "id": "eyes", "label": "El conejo del dango" }
         ],
         "hints": [
           "Prueba con cada uno como culpable y cuenta cuántos testigos mentirían. Debe salir exactamente uno.",
-          "Si tienes el expediente del piso 3: el de los ojos raros estuvo todo el rato en la rueda de reconocimiento. Tiene coartada."
+          "Si tienes el expediente del piso 3: el de los dientes ya tiene antecedentes de sobra. Y el conejo del dango no figura en el expediente: nunca pasó por la rueda."
         ],
-        "success": "Sentencia firme: el de los dientes sellaba permisos de fuga a deshoras. La apelación se ha extraviado en circunstancias chiquitiles.\n\nFRAGMENTO DE CONTRASEÑA 6/12: N\n\nPIEZA DEL SELLO 2/4 recuperada."
+        "success": "Sentencia firme: el de los dientes sellaba permisos de fuga a deshoras. La apelación se ha extraviado en circunstancias chiquitiles. El conejo del dango ha sido retirado de la sala por sonreír demasiado.\n\nFRAGMENTO DE CONTRASEÑA 6/12: N\n\nPIEZA DEL SELLO 2/4 recuperada."
       },
       "reward": {
         "name": "Custodia del chiquito de los dientes",
@@ -242,9 +242,9 @@
     },
     {
       "day": 10,
-      "floor": "Piso 10 · El casino de los dioses borrachillos",
+      "floor": "Piso 10 · El pachinko de los dioses borrachillos",
       "title": "La injusticia es una decisión artística",
-      "message": "La sucursal del casino interdimensional de playus acaba de reabrir. Un dios apuesta su omnisciencia y pregunta dónde está el baño. Otro intenta cambiar una maldición por monedas del TFT.\n\n>> Tira tu dado e introduce el resultado del 1 al 6, o utiliza el dado virtual.  El primer resultado registrado se conserva y reabrir el piso no vuelve a repartir el premio.\n\n~La única moneda admitida está impresa en chocolate.~",
+      "message": "La sucursal del pachinko interdimensional acaba de reabrir. Un dios apuesta su omnisciencia y pregunta dónde está el baño. Otro intenta cambiar una maldición por monedas del TFT.\n\n>> Tira tu dado e introduce el resultado del 1 al 6, o utiliza el dado virtual.  El primer resultado registrado se conserva y reabrir el piso no vuelve a repartir el premio.\n\n~La única moneda admitida está impresa en chocolate.~",
       "mission": {
         "type": "dice",
         "results": [
@@ -264,7 +264,7 @@
             "text": "Triple alianza con un taburete. No aporta nada, pero figura en acta."
           },
           { "face": 4, "gold": 100, "text": "Bendición del Pleto. Sus efectos son puramente imaginarios." },
-          { "face": 5, "gold": 125, "text": "El casino confunde tu peinado con una corona y paga tributo." },
+          { "face": 5, "gold": 125, "text": "El pachinko confunde tu peinado con una corona y paga tributo." },
           { "face": 6, "gold": 150, "text": "Premio mayor. Los dioses exigen una auditoría." }
         ],
         "success": "Resultado certificado. La banca pierde dignidad; tú ganas chiquitólares."
@@ -272,7 +272,7 @@
       "reward": {
         "name": "Boleto de fortuna",
         "gold": 0,
-        "item": "Ficha del casino",
+        "item": "Ficha del pachinko",
         "physical": "Sobre 10. Si no está contigo, un dado virtual sirve exactamente igual."
       }
     },
@@ -355,12 +355,12 @@
       "day": 14,
       "floor": "Piso 14 · La cocina del anarquista gastronómico",
       "title": "Una receta que exige refuerzos",
-      "message": "La cocina clandestina de Barcelona prepara algo que ninguna autoridad ha prohibido todavía. El cocinero lo considera un fracaso publicitario.\n\nEl ingrediente en la ficha es *una semilla pequeña y negra, conocida por acabar en un flan*. El Sistema ha censurado el resto para fingir que esto es difícil.\n\n>> Identifica el ingrediente y elige qué experimento preparar juntos. Podéis hacerlo durante estos días en Barcelona o dejarlo para después del viaje familiar. No hay que cocinar hoy ni cumplir una fecha límite.",
+      "message": "La cocina clandestina de Barcelona prepara algo que ninguna autoridad ha prohibido todavía. El cocinero lo considera un fracaso publicitario.\n\nEl ingrediente en la ficha es *una semilla pequeña y negra, conocida por acabar en un flan*. El Sistema ha censurado el resto para fingir que esto es difícil.\n\n>> Identifica el ingrediente y elige qué experimento preparar. No hay que cocinar hoy ni cumplir una fecha límite.",
       "mission": {
         "type": "form",
         "checkField": "ingredient",
         "answers": ["sesamo", "sesamo negro", "semillas de sesamo negro", "ajonjoli", "ajonjoli negro"],
-        "hints": ["También se llama ajonjolí."],
+        "hints": ["También se llama ajonjolí.", "Si conservas la Receta de supervivencia del piso 2, repásala: el cocinero ya usó esa semilla en un brebaje."],
         "cooperative": true,
         "fields": [
           { "id": "ingredient", "label": "Ingrediente misterioso", "maxLength": 80 },
@@ -410,7 +410,7 @@
       "day": 16,
       "floor": "Piso 16 · La Bolsa de los Chiquitólares",
       "title": "La inflación también tiene antecedentes",
-      "message": "El club mazamorrero abre la Bolsa de los Chiquitólares. Tres asesores ofrecen un activo cada uno, y cada uno afirma algo sobre cuál es el bueno:\n\n*Lolo S.A.*: «El bueno es la Deuda.»\n\n*Deuda pública*: «El bueno no es la Deuda.»\n\n*Cripto de plumas*: «El bueno no es Lolo S.A.»\n\nSolo una de las tres frases es cierta. Si elegiste un sello en el piso 7, se aplicará su bonus una sola vez.\n\n>> Elige el activo bueno. Ninguna decisión de esta pantalla es un consejo financiero.",
+      "message": "El club mazamorrero abre la Bolsa de los Chiquitólares. Tres asesores ofrecen un activo cada uno, y cada uno afirma algo sobre cuál es el bueno:\n\n*Lolo S.A.*: «El bueno es la Deuda.»\n\n*Deuda pública*: «El bueno no es la Deuda.»\n\n*Conejo del dango, S.A.*: «El bueno no es Lolo S.A.» ~Te ofrece su dango como garantía. Declinar es lo más sensato.~\n\nSolo una de las tres frases es cierta. Si elegiste un sello en el piso 7, se aplicará su bonus una sola vez.\n\n>> Elige el activo bueno. Ninguna decisión de esta pantalla es un consejo financiero.",
       "mission": {
         "type": "choice",
         "portalBonus": { "wealth": 75, "power": 25, "wisdom": 50 },
@@ -427,15 +427,15 @@
           },
           {
             "id": "feathers",
-            "label": "Criptomoneda respaldada por plumas de dragón",
-            "result": "Los dragones no tienen esas plumas. La auditoría ha descubierto el problema y se ha unido al negocio."
+            "label": "Dangos del conejo, respaldados por plumas de dragón",
+            "result": "Los dragones no tienen esas plumas. El conejo te entrega el dango como garantía y te mira demasiado rato. La auditoría ha huido."
           }
         ],
         "success": "Operación cerrada. Lolo S.A. controla el mercado de cojines y de patos de goma. El Banco Central recomienda comer el dinero antes de que pierda valor.\n\nFRAGMENTO DE CONTRASEÑA 10/12: D\n\nPIEZA DEL SELLO 3/4 recuperada.",
         "answer": "lolo",
         "hints": [
           "Prueba cada activo como «el bueno» y cuenta cuántas frases resultan ciertas. Debe salir exactamente una.",
-          "Si el bueno fuera la Deuda, la primera y la tercera serían ciertas a la vez."
+          "Si el bueno fuera la Deuda, la primera y la tercera serían ciertas a la vez.", "Si conservas la Ficha del pachinko (piso 10) o al chiquito de los dientes (piso 9), Lolo S.A. admite en voz baja que su frase es falsa."
         ]
       },
       "reward": {
@@ -465,7 +465,7 @@
           { "id": "dressingRoom", "label": "¿Tu exigencia absurda para el camerino?", "maxLength": 160 },
           {
             "id": "threat",
-            "label": "Bautiza una categoría de amenaza superior a la escala de la aduana",
+            "label": "Bautiza una categoría de amenaza más peligrosa que un eructo de volcán",
             "maxLength": 100
           }
         ],
@@ -495,7 +495,7 @@
         "success": "Cooperación con el Sistema aceptada. El vale estaba en la Sala. El Sistema pide que esto no conste como un favor.\n\nFRAGMENTO DE CONTRASEÑA 11/12: A"
       },
       "reward": {
-        "name": "Vale de aventura compartida",
+        "name": "Vale de cooperación con el Sistema",
         "gold": 200,
         "item": "Contrato cooperativo sin caducidad",
         "physical": "Vale del piso 18"
@@ -505,7 +505,7 @@
       "day": 19,
       "floor": "Piso 19 · El mercado negro de los favores",
       "title": "Un privilegio de origen confidencial",
-      "message": "Último piso en la mazmorra catalana. Un puesto sin nombre vende contratos que el Sistema se niega a incluir en la contabilidad. Hay uno reservado para ti y no caduca por traslado.\n\nUna entidad anónima con espíritu yordle ofrece un privilegio privado. Los detalles se acuerdan fuera del terminal; pregunta por ahí.\n\n>> Puedes aceptarlo, rechazarlo o dejarlo pendiente. Tú sabrás que te conviene.\n\n~La identidad del benefactor no está disponible. Su departamento de discreción está trabajando sorprendentemente bien.~",
+      "message": "Último piso en la mazmorra catalana. Un puesto sin nombre vende contratos que el Sistema se niega a incluir en la contabilidad. Hay uno reservado para ti y no caduca por traslado.\n\nUna entidad anónima con espíritu yordle ofrece un privilegio privado. Los detalles se acuerdan fuera del terminal; pregunta por ahí.\n\n>> Puedes aceptarlo, rechazarlo o dejarlo pendiente. Tú sabrás que te conviene.\n\n~Si conservas el Contrato de incursión del piso 1, el Sistema lo adjuntará como aval. No cambia nada, pero queda muy oficial.~\n\n~La identidad del benefactor no está disponible. Su departamento de discreción está trabajando sorprendentemente bien.~",
       "mission": {
         "type": "choice",
         "private": true,
@@ -526,7 +526,7 @@
             "result": "Documento archivado para otro momento. No caduca en este piso, veremos en los siguientes."
           }
         ],
-        "success": "Tu decisión queda registrada. "
+        "success": "Tu decisión queda registrada."
       },
       "reward": {
         "name": "Decisión soberana",
@@ -568,7 +568,7 @@
       "day": 21,
       "floor": "Piso 21 · El archivo de aventureros prescindibles",
       "title": "Acceso a tu expediente personal",
-      "message": "Se abre una ventanilla remota para permitir interacciones familiares. Ha cruzado tus declaraciones con una fuente muy fiable: tus otras declaraciones. El rigor científico es abrumador.\n\nEl sistema revisa tu expediente en este piso, que no ve muy claro que sobrevivas. Tu ficha distingue la fuerza que declaras tener de la habilidad para pretender que eres atacado por pelitos mientras duermes. Una es ajustable. La otra parece estructural.\n\n>> Revisa lo registrado y, presenta una alegación en el terminal. ¿Por qué deberíamos dejarte continuar?\n\n~Si conservas la Dosis de no hacer absolutamente nada del piso 11, el Sistema permite añadirla como prueba de tu serenidad.~\n\n~Tu expediente ha sido compartido con cero empresas de publicidad por esta app. El Sistema está decepcionado con Monetización.~",
+      "message": "Se abre una ventanilla remota para permitir interacciones familiares. Ha cruzado tus declaraciones con una fuente muy fiable: tus otras declaraciones. El rigor científico es abrumador.\n\nEl Sistema revisa tu expediente en este piso, que no ve muy claro que sobrevivas. Tu ficha distingue la fuerza que declaras tener de la habilidad para pretender que eres atacado por pelitos mientras duermes. Una es ajustable. La otra parece estructural.\n\n>> Revisa lo registrado y presenta una alegación en el terminal. ¿Por qué deberíamos dejarte continuar?\n\n~Si conservas la Poción de recuperación sucúbica del piso 11, el Sistema permite añadirla como prueba de tu serenidad.~\n\n~Tu expediente ha sido compartido con cero empresas de publicidad por esta app. El Sistema está decepcionado con Monetización.~",
       "mission": {
         "type": "form",
         "recap": true,
@@ -594,7 +594,7 @@
       "day": 22,
       "floor": "Piso 22 · Operación T.O.M.B.I.",
       "title": "Informe del agente especial",
-      "message": "*INFORME DE INTELIGENCIA CANINA. CLASIFICACIÓN: DESPROPORCIONADA.*\n\nLa ventanilla familiar informa de que agente especial t.o.m.b.i. está operativo en esta zona. El agente ha sido observado ladrando desde la ventana, mirando alternativamente a un juguete y a un humano, y moviendo la cola al recibir atención. La puerta está cerrada y el agente no la mira.\n\n>> Identifica el objetivo más probable de la operación.\n\n~Mañana se tramita su acreditación de inspector. Ha pedido que la medalla sea comestible.~",
+      "message": "*INFORME DE INTELIGENCIA CANINA. CLASIFICACIÓN: DESPROPORCIONADA.*\n\nLa ventanilla familiar informa de que agente especial T.O.M.B.I. está operativo en esta zona. El agente ha sido observado ladrando desde la ventana, mirando alternativamente a un juguete y a un humano, y moviendo la cola al recibir atención. La puerta está cerrada y el agente no la mira.\n\n>> Identifica el objetivo más probable de la operación.\n\n~Avistamiento sin confirmar: un conejo con un dango ha sido visto cerca de la ventanilla familiar. El agente Tombi ha ladrado. Es la reacción correcta.~\n\n~Mañana se tramita su acreditación de inspector. Ha pedido que la medalla sea comestible.~",
       "mission": {
         "type": "choice",
         "answer": "play",
@@ -621,7 +621,7 @@
       "day": 23,
       "floor": "Piso 23 · La inspección de equipajes de Tombi",
       "title": "El inspector admite sobornos. En forma de snacks.",
-      "message": "La ventanilla familiar presenta a *Tombi, unidad de recuperación de objetos y dignidad*. Ha olido una bolsa, ignorado tus credenciales y solicitado el control de las provisiones. La operación del piso 22 le ha proporcionado un ascenso; ni se ha dado cuenta. Tombi puede seguir con su vida de inspector sin horario, pero te quiere registrar igualmente.\n\n>> Registra tu objeto favorito para llevar al enfrentamiento final, un piso memorable y el personaje más peligroso. También vale «todavía no lo sé». \n\n~Si guardas la transcripción de Mazmorra Directo del piso 17, entrégala: Tombi la usará como prueba de que sabes escuchar.~\n\n~El sobre 20 sigue sellado. Tombi no está autorizado a comérselo. Mañana llega la autorización final.~",
+      "message": "La ventanilla familiar presenta a *Tombi, unidad de recuperación de objetos y dignidad*. Ha olido una bolsa, ignorado tus credenciales y solicitado el control de las provisiones. La operación del piso 22 le ha proporcionado un ascenso; ni se ha dado cuenta. Tombi puede seguir con su vida de inspector sin horario, pero te quiere registrar igualmente.\n\n>> Registra tu objeto favorito para llevar al enfrentamiento final, un piso memorable y el personaje más peligroso. También vale «todavía no lo sé».\n\n~Si guardas la transcripción de Mazmorra Directo del piso 17, entrégala: Tombi la usará como prueba de que sabes escuchar.~\n\n~El sobre 20 sigue sellado. Tombi no está autorizado a comérselo. Mañana llega la autorización final.~",
       "mission": {
         "type": "form",
         "recap": true,
@@ -643,7 +643,7 @@
         ],
         "success": "Inventario aprobado por Tombi. El inspector ha firmado con una pata y solicitado dietas.\n\nPIEZA DEL SELLO 4/4 recuperada. Mañana hay una anomalía que el Sistema no ha conseguido tapar."
       },
-      "reward": { "name": "Memoria del mazmorra", "gold": 200, "item": "Catálogo de tesoros y decisiones" },
+      "reward": { "name": "Memoria de la mazmorra", "gold": 200, "item": "Catálogo de tesoros y decisiones" },
       "character": {
         "id": "tombi",
         "name": "Tombi",
@@ -664,10 +664,10 @@
         "answers": ["gemma", "Gemma", "sucubo", "tu", "yordle", "Bonita", "feliznavidad", "feliz navidad"],
         "hints": [
           "Los fragmentos de contraseña van numerados del 1 al 12. Ordénalos.",
-          "Las letras, en orden, forman dos palabras. Una es una fiesta y la otra es un deseo.",
+          "Las letras, en orden, forman dos palabras. Juntas forman un deseo típico de estas fechas.",
           "Si te falta alguna, escribe el nombre de quien financió esta incursión: tu súcubo bonito. Su nombre es Gemma."
         ],
-        "success": "Autorización verificada. El sello se activa y el Sistema descubre quién financió este disparate: Gemma. Tu súcubo ha montado esta incursión porque te quiere muchísimo, y tal. El Sistema desea dejar constancia de su oposición a tanto mimo y tan poco rigor presupuestario.\n\nContraseña: felizNavidad.\n\nTítulo definitivo desbloqueado: DRAGONCITO DE ÉLITE.\n\nYa puedes abrir el sobre del piso 20: las entradas para Paco Pecado son vuestra aventura compartida. Si no llevaste el sobre, la entrega queda pendiente hasta que podáis recogerlo; la revelación y el título son tuyos igualmente. No hay que volver a Barcelona hoy. La fecha y las condiciones serán las de las entradas reales."
+        "success": "Autorización verificada. El sello se activa y el Sistema descubre quién financió este disparate: Gemma. Tu súcubo ha montado esta incursión porque te quiere muchísimo, y tal. El Sistema desea dejar constancia de su oposición a tanto mimo y tan poco rigor presupuestario.\n\nContraseña: felizNavidad.\n\nEl conejo del dango intentó quedarse con el sello en el último momento y ha sido retirado con su dango. El Sistema pide que no se hable más del asunto.\n\nTítulo definitivo desbloqueado: DRAGONCITO DE ÉLITE.\n\nYa puedes abrir el sobre del piso 20: las entradas para Paco Pecado son vuestra aventura compartida. Si no llevaste el sobre, la entrega queda pendiente hasta que podáis recogerlo; la revelación y el título son tuyos igualmente. No hay que volver a Barcelona hoy. La fecha y las condiciones serán las de las entradas reales."
       },
       "reward": {
         "name": "Mazmorra superada",
