@@ -778,11 +778,11 @@
     for (const [choice, bonus] of [["power",25],["wisdom",50]]){
       fresh(); await load();
       open(7); set("choice", choice); submit();
-      open(16); set("choice", "lolo"); submit();
+      open(16); set("choice", "n99"); submit();
       assert(record(16).bonus === bonus, `Bonus de portal ${choice}: ${bonus}`);
     }
     fresh(); await load();
-    open(16); set("choice", "lolo"); submit();
+    open(16); set("choice", "n99"); submit();
     assert(record(16).completed && record(16).bonus === 0, "Se puede jugar la Bolsa sin completar el portal");
     open(7); set("choice", "wealth"); submit();
     assert(record(16).bonus === 0, "Un portal posterior no modifica un premio ya concedido");
