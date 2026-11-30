@@ -302,7 +302,7 @@
       "day": 12,
       "floor": "Piso 12 · La corte de (Lo)Lord",
       "title": "Audiencia con (Lo)Lord",
-      "message": "Un maullido rompe el silencio en la mazmorra. Una criatura negra, rechoncha y peligrosamente roncante ocupa su trono, es decir, tu cuerpo. Lolo acaba de prohibir los horarios que no le favorecen.\n\nSu señoría reconoce a Samu como alfa siempre que eso no interfiera con sus propias decisiones. La constitución tiene dos artículos: «mío» y «también mío».\n\nLolo dicta por decreto la duración de sus siestas, en minutos, y exige que la cuenta siga una pauta secreta:\n\n*2, 3, 5, 9, 17, …*\n\n>> ¿Cuántos minutos durará la siguiente siesta? Escribe el número para desbloquear la carta de Lolo que te permitirá seguir avanzando. La tarea se resuelve en este piso, tanto si el monarca está cerca como si gobierna a distancia. No hace falta molestarlo ni alterar sus rutinas.",
+      "message": "Un maullido rompe el silencio en la mazmorra. Una criatura negra, rechoncha y peligrosamente roncante ocupa su trono, es decir, tu cuerpo. Lolo acaba de prohibir los horarios que no le favorecen.\n\nSu señoría reconoce a Samu como alfa siempre que eso no interfiera con sus propias decisiones. La constitución tiene dos artículos: «mío» y «también mío».\n\nLolo dicta por decreto la duración de sus siestas, en minutos, y exige que la cuenta siga una pauta secreta:\n\n*2, 3, 5, 9, 17, …*\n\n>> ¿Cuántos minutos durará la siguiente siesta? Escribe el número para desbloquear la carta de Lolo que te permitirá seguir avanzando. La tarea se resuelve en este piso, tanto si el alfa de repuesto está cerca como si gobierna a distancia. No hace falta molestarlo ni alterar sus rutinas.",
       "mission": {
         "type": "puzzle",
         "answers": ["33", "treinta y tres"],
@@ -331,13 +331,13 @@
     },
     {
       "day": 13,
-      "floor": "Piso 13 · El vivero de dragones malcriados",
+      "floor": "Piso 13 · El vivero de bichos malcriados",
       "title": "No te ha elegido. Ha elegido tus cosas.",
-      "message": "Este piso tramita adopciones de dragones. El vivero está lleno de criaturas pequeñas y demandas grandes. Una exige un camerino; otra intenta comerse el contrato.\n\nUna cría se ha sentado encima de tus pertenencias. Técnicamente, la negociación ya ha terminado. Es lo bastante pequeña para viajar contigo cuando el día 20 cambies de zona.\n\n>> Ponle nombre, personalidad, habilidad y un defecto ridículo. No estamos creando una criatura equilibrada: estamos creando un problema con alas.",
+      "message": "Bienvenido al centro de adopción de bichos. El vivero está lleno de criaturas pequeñas y demandas grandes. Una exige un camerino; otra intenta comerse su contrato de adopción .\n\nUna cría se ha sentado encima de tus pertenencias. Técnicamente, dentro del sobre 13. La negociación ya ha terminado. Es lo bastante pequeña para viajar contigo cuando el día 20... pasen cosas. más cosas. Si es que llegas a verlas. \n\n>> Ponle nombre, personalidad, habilidad y un defecto ridículo. No estamos creando una criatura equilibrada: estamos creando un problema de mantenimiento.",
       "mission": {
         "type": "form",
         "fields": [
-          { "id": "companion", "label": "Nombre de tu dragón", "maxLength": 60 },
+          { "id": "companion", "label": "Nombre de tu bicho", "maxLength": 60 },
           { "id": "personality", "label": "Personalidad", "maxLength": 160 },
           { "id": "ability", "label": "Habilidad", "maxLength": 160 },
           { "id": "flaw", "label": "Defecto ridículo", "maxLength": 160 }
@@ -349,7 +349,7 @@
         "gold": 150,
         "attributes": { "strength": 1 },
         "title": "Dragonet con responsabilidades",
-        "item": "Dragón de compañía",
+        "item": "Bicho de compañía",
         "physical": "Sobre 13. Su ficha digital funciona aunque todavía no lo hayas recogido."
       }
     },
@@ -357,14 +357,14 @@
       "day": 14,
       "floor": "Piso 14 · La cocina del anarquista gastronómico",
       "title": "Una receta que exige refuerzos",
-      "message": "La cocina clandestina de Barcelona prepara algo que ninguna autoridad ha prohibido todavía. El cocinero lo considera un fracaso publicitario.\n\nEl ingrediente en la ficha es *una semilla pequeña y negra, conocida por acabar en un flan*. El Sistema ha censurado el resto para fingir que esto es difícil.\n\n>> Identifica el ingrediente y elige qué experimento preparar. No hay que cocinar hoy ni cumplir una fecha límite.",
+      "message": "La cocina clandestina de este piso prepara algo que ninguna autoridad ha prohibido todavía. Pero necesitas poner tus dotes de chef a prueba para desvelar la receta.\n\nEl ingrediente en la ficha es *una semilla pequeña y negra, conocida por acabar en un postre*. El Sistema ha censurado el resto para fingir que esto es difícil.\n\n>> Identifica el ingrediente y elige qué experimento preparar. No hay que cocinar hoy. Pero prepara tus cuchillos por si acaso.",
       "mission": {
         "type": "form",
         "checkField": "ingredient",
         "answers": ["sesamo", "sesamo negro", "semillas de sesamo negro", "ajonjoli", "ajonjoli negro"],
         "hints": [
           "También se llama ajonjolí.",
-          "Si conservas la Receta de supervivencia del piso 2, repásala: el cocinero ya usó esa semilla en un brebaje."
+          "Puede no ser negro (pero qué aburrido!)"
         ],
         "cooperative": true,
         "fields": [
@@ -373,7 +373,7 @@
             "id": "recipe",
             "label": "Experimento",
             "options": [
-              { "id": "flan", "label": "Flan" },
+              { "id": "flan", "label": "Postre" },
               { "id": "savoury", "label": "Plato salado" },
               { "id": "improvise", "label": "Improvisación de dudosa calidad supervisada por el hambre" }
             ]
@@ -393,7 +393,7 @@
       "day": 15,
       "floor": "Piso 15 · La aduana de los infiernos gastronómicos",
       "title": "Etiquetas con mala fe",
-      "message": "La aduana inspecciona tres tubos antes del próximo cambio de zona: *Cosquilleo de lagartija*, *Estornudo de wendigo* y *Eructo de volcán*. Un chiquito ha cambiado las etiquetas y *todas* están mal puestas.\n\nEl inspector solo sabe una cosa más: el tubo etiquetado «Eructo» no contiene Cosquilleo. No hace falta probar nada, cocinar ni transportar comida en el viaje familiar.\n\n>> ¿Qué contiene en realidad el tubo etiquetado «Cosquilleo»?",
+      "message": "Has llegado a un piso de transición. La aduana inspecciona tres tubos: *Cosquilleo de lagartija*, *Estornudo de mentalista* y *Eructo de volcán*. Un chiquito ha cambiado las etiquetas y *todas* están mal puestas.\n\nEl inspector solo sabe una cosa más: el tubo etiquetado «Eructo» no contiene Cosquilleo. No hace falta probar nada, cocinar ni transportar comida en el viaje familiar.\n\n>> ¿Qué contiene en realidad el tubo etiquetado «Cosquilleo»?",
       "mission": {
         "type": "puzzle",
         "answers": ["eructo de volcan", "eructo", "3"],
@@ -415,7 +415,7 @@
       "day": 16,
       "floor": "Piso 16 · La Bolsa de los Chiquitólares",
       "title": "La inflación también tiene antecedentes",
-      "message": "El club mazamorrero abre la Bolsa de los Chiquitólares. El *Conejo del dango, S.A.* te ofrece una inversión de *100 chiquitólares* y te acaricia el dango como garantía. Declinar es lo más sensato.\n\nEn un día de bolsa, la inversión *sube un 10 %*. Al día siguiente, *baja un 10 %*. Si elegiste un sello en el piso 7, se aplicará su bonus una sola vez.\n\n>> ¿Cuántos chiquitólares te quedan al final? Ninguna decisión de esta pantalla es un consejo financiero.",
+      "message": "El club mazamorrero abre la Bolsa de los Chiquitólares en el piso 16. El *Conejo del dango, S.A.* te ofrece una inversión de *100 chiquitólares* y te acaricia el dango como garantía. Declinar es lo más sensato.\n\nEn un día de bolsa, la inversión *sube un 10 %*. Al día siguiente, *baja un 10 %*. Si elegiste un sello en el piso 7, se aplicará su bonus una sola vez.\n\n>> ¿Cuántos chiquitólares te quedan al final? Ninguna decisión de esta pantalla es un consejo financiero.",
       "mission": {
         "type": "choice",
         "portalBonus": { "wealth": 75, "power": 25, "wisdom": 50 },
@@ -423,17 +423,17 @@
           {
             "id": "n121",
             "label": "121 chiquitólares",
-            "result": "Las subidas y bajadas no se compensan así. El conejo te mira demasiado rato."
+            "result": "Las subidas y bajadas no se compensan así. El conejo te mira mal demasiado rato."
           },
           {
             "id": "n100",
             "label": "100 chiquitólares",
-            "result": "Sube y baja lo mismo, pero no sobre la misma cantidad. La auditoría ha huido."
+            "result": "Sube y baja lo mismo, pero no sobre la misma cantidad. Los auditores lloran."
           },
           {
             "id": "n99",
             "label": "99 chiquitólares",
-            "result": "Un 10 % de 110 es más que un 10 % de 100. Pierdes un chiquitólar y la dignidad."
+            "result": "Un 10 % de 110 es más que un 10 % de 100. Pierdes un chiquitólar y la dignidad, pero las mates las sigues llevando bien. ¡Enhorabuena!"
           },
           {
             "id": "n90",
@@ -441,7 +441,7 @@
             "result": "La bajada se calcula sobre 110, no sobre 100. Ese error se paga caro en la Bolsa."
           }
         ],
-        "success": "Operación cerrada. El Conejo del dango, S.A. queda auditado y recomienda no volver a hablarle. El Banco Central recomienda comer el dinero antes de que pierda valor.\n\nFRAGMENTO DE CONTRASEÑA 10/12: D\n\nPIEZA DEL SELLO 3/4 recuperada.",
+        "success": "Operación cerrada. El Conejo del dango, S.A. queda auditado y puede no volver a hablarle (no se dice nada de lamerte). El Banco Interestelar recomienda comer el contenido del sobre 16 antes de que pierda valor.\n\nFRAGMENTO DE CONTRASEÑA 10/12: D\n\nPIEZA DEL SELLO 3/4 recuperada.",
         "answer": "n99",
         "hints": [
           "Calcula cada paso por separado: primero cuánto vale tras subir un 10 %.",
@@ -452,21 +452,21 @@
         "name": "Fortuna no reconocida por ningún banco",
         "gold": 150,
         "item": "Cartera de inversión chiquitil",
-        "physical": "sobre 16. El saldo digital no depende de haberlas recibido."
+        "physical": "sobre 16. El saldo digital no depende de haberlo recibido."
       }
     },
     {
       "day": 17,
       "floor": "Piso 17 · Mazmorra Directo",
       "title": "El mazmorrero responde",
-      "message": "Mazmorra Directo conecta con la mazmorra para repasar el regreso de Corea, la expedición rural y el dudoso prestigio adquirido desde entonces. El público aplaude cada vez que se enciende un cartel: «APLAUDIR O RELLENAR UN FORMULARIO».\n\nProducción tiene tus declaraciones anteriores. No porque sea profesional: porque un chiquito ha vendido el archivo. El clan de El Ejido puede verse aludido sin tener que estar presente.\n\n>> Contesta seis preguntas rápidas. Una frase por respuesta. No hay cámara, audio ni obligación de actuar.",
+      "message": "Mazmorra Directo conecta con la mazmorra para repasar tu mediocre trayectoria mazmorrera y el dudoso prestigio adquirido desde entonces. El público aplaude cada vez que se enciende un cartel: «APLAUDIR O RELLENAR UN FORMULARIO».\n\nProducción tiene copias de tus declaraciones anteriores. No porque sea profesional: porque un chiquito ha vendido el archivo. El clan de El Ejido puede verse aludido sin tener que estar presente.\n\n>> Contesta seis preguntas rápidas. Una frase por respuesta. No hay cámara, audio ni obligación de actuar.",
       "mission": {
         "type": "form",
         "recap": true,
         "fields": [
           { "id": "failure", "label": "¿Tu fracaso más glorioso en esta incursión?", "maxLength": 200 },
           { "id": "government", "label": "¿Qué cargo aceptarías en el gobierno de Lolo?", "maxLength": 160 },
-          { "id": "song", "label": "¿Qué canción tarareas cuando crees que nadie escucha?", "maxLength": 160 },
+          { "id": "song", "label": "¿Qué canción tarareas hoy?", "maxLength": 160 },
           {
             "id": "defence",
             "label": "¿Qué alegas ante la acusación de exceso de confianza?",
@@ -475,7 +475,7 @@
           { "id": "dressingRoom", "label": "¿Tu exigencia absurda para el camerino?", "maxLength": 160 },
           {
             "id": "threat",
-            "label": "Bautiza una categoría de amenaza más peligrosa que un eructo de volcán",
+            "label": "¿Qué amenaza considerarías la más peligrosa?",
             "maxLength": 100
           }
         ],
@@ -487,14 +487,14 @@
         "attributes": { "charm": 1 },
         "title": "Invitado con camerino",
         "item": "Transcripción de Mazmorra Directo",
-        "physical": "sobre 17. El camerino no está incluido."
+        "physical": "sobre 17. Puede que llegue en diferido."
       }
     },
     {
       "day": 18,
-      "floor": "Piso 18 · El departamento de actividades cooperativas",
+      "floor": "Piso 18 · El esplai de actividades cooperativas",
       "title": "Un contrato con letra pequeña",
-      "message": "El departamento de actividades cooperativas está vacío, pero el Sistema te propone cooperar con él. Ante la puerta de un cuarto hay tres interruptores, y dentro hay una única bombilla. Solo uno de ellos la enciende.\n\nEl Sistema los controla desde fuera, así que puedes colocarlos como quieras y esperar el tiempo que haga falta. Pero solo tienes derecho a *entrar una vez* y no se ve nada desde la puerta.\n\n>> ¿Cómo averiguas con seguridad cuál es el interruptor bueno?",
+      "message": "El esplai de actividades cooperativas está vacío desde que se descubrió que las gincamas no existem, pero el Sistema te propone cooperar con él con un jueguecillo tonto para pasar de piso. Ante la puerta de un cuarto hay tres interruptores, y dentro hay una única bombilla. Solo uno de ellos la enciende.\n\nEl Sistema los controla desde fuera, así que puedes colocarlos como quieras y esperar el tiempo que haga falta. Pero solo tienes derecho a *entrar una vez* y no se ve nada desde la puerta.\n\n>> ¿Cómo averiguas con seguridad cuál es el interruptor bueno?",
       "mission": {
         "type": "choice",
         "hints": [
@@ -516,22 +516,22 @@
         "name": "Vale de cooperación con el Sistema",
         "gold": 200,
         "item": "Contrato cooperativo sin caducidad",
-        "physical": "Vale del piso 18"
+        "physical": "Sobre 18"
       }
     },
     {
       "day": 19,
       "floor": "Piso 19 · El mercado negro de los favores",
       "title": "Un privilegio de origen confidencial",
-      "message": "Último piso en la mazmorra catalana. Un puesto sin nombre vende contratos que el Sistema se niega a incluir en la contabilidad. Hay uno reservado para ti y no caduca por traslado.\n\nUna entidad anónima con espíritu yordle ofrece un privilegio privado. Los detalles se acuerdan fuera del terminal; pregunta por ahí.\n\n>> Puedes aceptarlo, rechazarlo o dejarlo pendiente. Tú sabrás que te conviene.\n\n~Si conservas el Contrato de incursión del piso 1, el Sistema lo adjuntará como aval. No cambia nada, pero queda muy oficial.~\n\n~La identidad del benefactor no está disponible. Su departamento de discreción está trabajando sorprendentemente bien.~",
+      "message": "Último piso urbano (ups, se me escapó). Has llegado a un mercado clandestino, lleno de todos los vicios que puedas imaginar. Un puesto sin nombre vende fortunas que el Sistema se niega a incluir en la contabilidad. Hay una reservado para ti y no caduca por traslado.\n\nUna entidad anónima con espíritu yordle te ofrece un privilegio privado. Los detalles se acuerdan fuera del terminal; pregunta por ahí.\n\n>> Puedes aceptarlo, rechazarlo o dejarlo pendiente. Tú sabrás que te conviene.\n\n~Si conservas el Contrato de incursión del piso 1, el Sistema lo adjuntará como aval. No cambia nada, pero queda muy oficial.~\n\n~La identidad del benefactor no está disponible. Su departamento de discreción está trabajando sorprendentemente bien.~",
       "mission": {
         "type": "choice",
         "private": true,
         "options": [
           {
             "id": "accept",
-            "label": "Aceptar, sin compromiso de canjearlo",
-            "result": "Privilegio guardado. Cancelable."
+            "label": "Aceptar",
+            "result": "Privilegio guardado. Get ready, baby."
           },
           {
             "id": "decline",
@@ -551,14 +551,14 @@
         "gold": 200,
         "title": "Negociador soberano",
         "item": "Privilegio confidencial",
-        "physical": "Sobre 19. No hace falta abrirlo ni utilizarlo para seguir jugando."
+        "physical": "Sobre 19."
       }
     },
     {
       "day": 20,
       "floor": "Piso 20 · El depósito de objetos no identificados",
       "title": "No abras ese sobre. Por una vez.",
-      "message": "Hoy trasladamos la mazmorra. Porque patatas.\n\nLa clave del piso 20 puede que vaya ya en tu equipaje, entregada antes de la mudanza. La ficha está censurada: NO MIRES.\n\n>> Registra el objeto legendario. Si lo llevas encima, guárdalo cerrado hasta resolver el piso 24 (qué optimista, eh?). Si no lo tienes, marca recogida pendiente: recibirás más información.\n\n~Intentar mirar al trasluz es comprensible, pero poco profesional.~",
+      "message": "Hoy trasladamos la mazmorra. Porque patatas.\n\nLa clave del piso 20 puede que vaya ya en tu equipaje. La ficha está censurada: NO MIRES.\n\n>> Registra el objeto legendario. Si lo llevas encima, guárdalo cerrado hasta resolver el piso 24 (qué optimista, eh?). Si no lo tienes, marca recogida pendiente: recibirás más información.\n\n~Intentar mirar al trasluz es comprensible, pero poco profesional.~",
       "mission": {
         "type": "choice",
         "options": [
@@ -586,7 +586,7 @@
       "day": 21,
       "floor": "Piso 21 · El archivo de aventureros prescindibles",
       "title": "Acceso a tu expediente personal",
-      "message": "Se abre una ventanilla remota para permitir interacciones familiares. Ha cruzado tus declaraciones con una fuente muy fiable: tus otras declaraciones. El rigor científico es abrumador.\n\nEl Sistema revisa tu expediente en este piso, que no ve muy claro que sobrevivas. Tu ficha distingue la fuerza que declaras tener de la habilidad para pretender que eres atacado por pelitos mientras duermes. Una es ajustable. La otra parece estructural.\n\n>> Revisa lo registrado y presenta una alegación en el terminal. ¿Por qué deberíamos dejarte continuar?\n\n~Si conservas la Poción de recuperación sucúbica del piso 11, el Sistema permite añadirla como prueba de tu serenidad.~\n\n~Tu expediente ha sido compartido con cero empresas de publicidad por esta app. El Sistema está decepcionado con Monetización.~",
+      "message": "¡Sorpresa! Se abre una ventanilla remota para permitir interacciones familiares. Ha cruzado tus declaraciones con una fuente muy fiable: tus otras declaraciones. El rigor científico es abrumador.\n\nEl Sistema revisa tu expediente en este piso, que no ve muy claro que sobrevivas. Tu ficha distingue la fuerza que declaras tener de la habilidad para pretender que eres atacado por pelitos mientras duermes. Una es ajustable. La otra parece estructural.\n\n>> Revisa lo registrado y presenta una alegación en el terminal. ¿Por qué deberíamos dejarte continuar?\n\n~Si conservas la Poción de recuperación sucúbica del piso 11, el Sistema permite añadirla como prueba de tu serenidad.~\n\n~Tu expediente ha sido compartido con cero empresas de publicidad por esta app. El Sistema está decepcionado con Monetización.~",
       "mission": {
         "type": "form",
         "recap": true,
@@ -610,9 +610,9 @@
     },
     {
       "day": 22,
-      "floor": "Piso 22 · Operación T.O.M.B.I.",
+      "floor": "Piso 22 · Centro de operaciones T.O.M.B.I.",
       "title": "Informe del agente especial",
-      "message": "*INFORME DE INTELIGENCIA CANINA. CLASIFICACIÓN: DESPROPORCIONADA.*\n\nLa ventanilla familiar informa de que agente especial T.O.M.B.I. está operativo en esta zona. El agente ha sido observado ladrando desde la ventana, mirando alternativamente a un juguete y a un humano, y moviendo la cola al recibir atención. La puerta está cerrada y el agente no la mira.\n\n>> Identifica el objetivo más probable de la operación.\n\n~Avistamiento sin confirmar: un conejo con un dango ha sido visto cerca de la ventanilla familiar. El agente Tombi ha ladrado. Es la reacción correcta.~\n\n~Mañana se tramita su acreditación de inspector. Ha pedido que la medalla sea comestible.~",
+      "message": "*INFORME DE INTELIGENCIA CANINA. CLASIFICACIÓN: DESPROPORCIONADA.*\n\nLa ventanilla familiar informa de que agente especial T.O.M.B.I. está operativo en esta zona. El agente ha sido observado ladrando desde la ventana, mirando alternativamente a un juguete y a un humano, y moviendo la cola al recibir atención. La puerta está cerrada y el agente no la mira.\n\n>> Identifica el objetivo más probable de la operación.\n\n~Avistamiento sin confirmar: un dango ha sido visto cerca de la ventanilla familiar. El agente Tombi ha ladrado. Es la reacción correcta.~\n\n~Mañana se tramita su acreditación de inspector. Ha pedido que la medalla sea comestible.~",
       "mission": {
         "type": "choice",
         "answer": "play",
@@ -623,23 +623,23 @@
         ],
         "hints": [
           "El juguete, la mirada y la reacción a la atención apuntan al mismo objetivo.",
-          "Si conservas el salvoconducto del piso 12, el Sistema lo valida: un agente que pide atención no pide una fuga."
+          "Si conservas el salvoconducto felino del piso 12, el Sistema lo valida: un agente que pide atención no pide una fuga."
         ],
-        "success": "Objetivo identificado: reclutamiento lúdico. Tombi ha manipulado a la cadena de mando usando la cola. Operación impecable. Sácalo a pasear.\n\nFRAGMENTO DE CONTRASEÑA 12/12: D"
+        "success": "Objetivo identificado: reclutamiento lúdico. T.O.M.B.I ha manipulado a la cadena de mando usando la cola. Operación impecable. Sácalo a pasear.\n\nFRAGMENTO DE CONTRASEÑA 12/12: D"
       },
       "reward": {
         "name": "Medalla de honor canina",
         "gold": 200,
         "attributes": { "wit": 1 },
         "title": "Enlace de operaciones T.O.M.B.I.",
-        "item": "Informe secreto del agente Tombi"
+        "item": "Informe secreto del agente T.O.M.B.I."
       }
     },
     {
       "day": 23,
       "floor": "Piso 23 · La inspección de equipajes de Tombi",
       "title": "El inspector admite sobornos. En forma de snacks.",
-      "message": "La ventanilla familiar presenta a *Tombi, unidad de recuperación de objetos y dignidad*. Ha olido una bolsa, ignorado tus credenciales y solicitado el control de las provisiones. La operación del piso 22 le ha proporcionado un ascenso; ni se ha dado cuenta. Tombi puede seguir con su vida de inspector sin horario, pero te quiere registrar igualmente.\n\n>> Registra tu objeto favorito para llevar al enfrentamiento final, un piso memorable y el personaje más peligroso. También vale «todavía no lo sé».\n\n~Si guardas la transcripción de Mazmorra Directo del piso 17, entrégala: Tombi la usará como prueba de que sabes escuchar.~\n\n~El sobre 20 sigue sellado. Tombi no está autorizado a comérselo. Mañana llega la autorización final.~",
+      "message": "La ventanilla familiar presenta a *T.O.M.B.I., unidad de pérdida de objetos*. Ha olido una bolsa, ignorado tus credenciales y solicitado el control de las provisiones. La operación del piso 22 le ha proporcionado un ascenso; ni se ha dado cuenta. T.O.M.B.I. puede seguir con su vida de inspector sin horario, pero te quiere registrar igualmente.\n\n>> Con tanta tontería, el Sistema ha olvidado decirte que ESTE ES EL PENÚLTIMO PISO. Qué rápido pasan los pisos, eh? Registra tu objeto favorito para llevar al enfrentamiento final, un piso memorable y el personaje más peligroso que crees haberte cruzado. Quién sabe, puede no haber sido por última vez. \n\n~Si guardas la transcripción de Mazmorra Directo del piso 17, repásala: T.O.M.B.I. la usará como prueba de que sabes escuchar.~\n\n~El sobre 20 sigue sellado. T.O.M.B.I. no está autorizado a comérselo. Dulces sueños, que mañana llega la batalla final.~",
       "mission": {
         "type": "form",
         "recap": true,
@@ -659,7 +659,7 @@
             "maxLength": 300
           }
         ],
-        "success": "Inventario aprobado por Tombi. El inspector ha firmado con una pata y solicitado dietas.\n\nPIEZA DEL SELLO 4/4 recuperada. Mañana hay una anomalía que el Sistema no ha conseguido tapar."
+        "success": "Inventario aprobado por T.O.M.B.I. El inspector ha firmado con una pata y solicitado dietas.\n\nPIEZA DEL SELLO 4/4 recuperada. Mañana hay una anomalía que el Sistema no ha conseguido tapar."
       },
       "reward": { "name": "Memoria de la mazmorra", "gold": 200, "item": "Catálogo de tesoros y decisiones" },
       "character": {
@@ -676,22 +676,22 @@
       "day": 24,
       "floor": "Piso 24 · El piso que no figura en los mapas",
       "title": "Una última anomalía",
-      "message": "La mazmorra alcanza el último piso. Por fin, que esto ya cansa un poco.\n\nEl sello robado en el piso 3 está completo: sus cuatro piezas encajan. Para activarlo hace falta una contraseña, y el Sistema te ha ido dando sus letras a lo largo de la incursión.\n\n>> Escribe la contraseña de 12 letras. Si no las has reunido todas, también vale el nombre de quien financió esta incursión. Después podrás abrir el sobre 20, si viajó contigo.\n\n~No necesitas completar los otros 23 pisos ni interrumpir los planes familiares. Esto nunca ha sido un examen.~",
+      "message": "La mazmorra alcanza el último piso. Por fin, que esto ya cansa un poco.\n\nEl sello robado en el piso 3 está completo: sus cuatro piezas encajan. Para activarlo hace falta una contraseña, y el Sistema te ha ido dando sus letras a lo largo de la incursión.\n\n>> Escribe la contraseña de 12 letras. Si no las has reunido todas, también vale el nombre de quien financió esta incursión. Después podrás abrir el sobre 20, si viajó contigo.\n\n~No necesitas completar los otros 23 pisos ni interrumpir los planes familiares. Esto nunca ha sido un examen, solo una gran broma.~",
       "mission": {
         "type": "puzzle",
         "answers": ["gemma", "Gemma", "sucubo", "tu", "yordle", "Bonita", "feliznavidad", "feliz navidad"],
         "hints": [
           "Los fragmentos de contraseña van numerados del 1 al 12. Ordénalos.",
           "Las letras, en orden, forman dos palabras. Juntas forman un deseo típico de estas fechas.",
-          "Si te falta alguna, escribe el nombre de quien financió esta incursión: tu súcubo bonito. Su nombre es Gemma."
+          "Si te falta alguna, escribe el nombre de quien financió esta incursión: tu súcubo preferido."
         ],
-        "success": "Autorización verificada. El sello se activa y el Sistema descubre quién financió este disparate: Gemma. Tu súcubo ha montado esta incursión porque te quiere muchísimo, y tal. El Sistema desea dejar constancia de su oposición a tanto mimo y tan poco rigor presupuestario.\n\nContraseña: felizNavidad.\n\nEl conejo del dango intentó quedarse con el sello en el último momento y ha sido retirado con su dango. El Sistema pide que no se hable más del asunto.\n\nTítulo definitivo desbloqueado: DRAGONCITO DE ÉLITE.\n\nYa puedes abrir el sobre del piso 20: las entradas para Paco Pecado son vuestra aventura compartida. Si no llevaste el sobre, la entrega queda pendiente hasta que podáis recogerlo; la revelación y el título son tuyos igualmente. No hay que volver a Barcelona hoy. La fecha y las condiciones serán las de las entradas reales."
+        "success": "Autorización verificada. El sello se activa y el Sistema descubre quién financió este disparate: Gemma. Tu súcubo concubino ha montado esta incursión porque te quiere, y tal. El Sistema desea dejar constancia de su oposición a tanto mimo y tan poco rigor presupuestario.\n\nEl conejo del dango intentó quedarse con el sello en el último momento y ha sido retirado con su dango. El Sistema pide que no se hable más del asunto.\n\nTítulo definitivo desbloqueado: DRAGONET DE ÉLITE.\n\nYa puedes abrir el sobre del piso 20. Si no llevaste el sobre, la entrega queda pendiente hasta que puedas recogerlo; la revelación y el título son tuyos igualmente. "
       },
       "reward": {
         "name": "Mazmorra superada",
         "gold": 1000,
         "attributes": { "strength": 1, "wit": 1, "charm": 1 },
-        "title": "DRAGONCITO DE ÉLITE",
+        "title": "DRAGONET DE ÉLITE",
         "item": "Autorización de apertura del sobre 20"
       }
     }
