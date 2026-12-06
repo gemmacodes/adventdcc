@@ -19,7 +19,7 @@ window.CONFIG = {
     // 1. Instala la app gratuita "ntfy" en tu móvil.
     // 2. Suscríbete a un tema (topic) SECRETO difícil de adivinar.
     // 3. Pon aquí el MISMO tema. Las alertas llegan como notificaciones push.
-    ntfyTopic: "dcc-samu-CAMBIAME-9f3a2",
+    ntfyTopic: "dcc-mazmorra-c14b260691133fed",
     server: "https://ntfy.sh"
   }
 };
