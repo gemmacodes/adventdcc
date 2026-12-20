@@ -585,21 +585,13 @@
     {
       "day": 21,
       "floor": "Piso 21 · El archivo de aventureros prescindibles",
-      "title": "Acceso a tu expediente personal",
-      "message": "¡Sorpresa! Se abre una ventanilla remota para permitir interacciones familiares. Ha cruzado tus declaraciones con una fuente muy fiable: tus otras declaraciones. El rigor científico es abrumador.\n\nEl Sistema revisa tu expediente en este piso, que no ve muy claro que sobrevivas. Tu ficha distingue la fuerza que declaras tener de la habilidad para pretender que eres atacado por pelitos mientras duermes. Una es ajustable. La otra parece estructural.\n\n>> Revisa lo registrado y presenta una alegación en el terminal. ¿Por qué deberíamos dejarte continuar?\n\n~Si conservas la Poción de recuperación sucúbica del piso 11, el Sistema permite añadirla como prueba de tu serenidad.~\n\n~Tu expediente ha sido compartido con cero empresas de publicidad por esta app. El Sistema está decepcionado con Monetización.~",
+      "title": "Trámite de correspondencia picante",
+      "message": "¡Sorpresa! Se abre una ventanilla remota para permitir interacciones familiares. Y, ya puestos, alguna menos familiar.\n\nEl Sistema revisa tu expediente en este piso y detecta un hueco administrativo grave: cero fotos picantes tramitadas en toda la incursión. Ha consultado a su departamento jurídico. Le han pedido que no vuelva a llamar.\n\n>> En cualquiera de los días de tu estancia vacacional (no tiene por qué ser hoy), envía una foto picante o coqueta a quien tú ya sabes, o solicítale una. Cualquiera de las dos opciones vale. El intercambio se hace fuera de esta app, por vuestro canal privado, y solo si apetece: nadie está obligado a enviar ni a aceptar nada. Cuando quieras, marca la misión como completada.\n\n~El Sistema no ve, no guarda y no pide pruebas. Ni siquiera sabe qué opción elegiste. Por una vez, está orgulloso de su ignorancia.~\n\n~Si conservas la Poción de recuperación sucúbica del piso 11, el Sistema recomienda tenerla a mano. Por si acaso.~",
       "mission": {
         "type": "form",
         "recap": true,
-        "fields": [
-          {
-            "id": "appeal",
-            "label": "Alegación al Sistema (opcional)",
-            "type": "textarea",
-            "required": false,
-            "maxLength": 400
-          }
-        ],
-        "success": "Expediente revisado. Tu alegación será leída por alguien que probablemente estaba durmiendo."
+        "fields": [],
+        "success": "Trámite archivado. El Sistema no sabe en qué dirección viajó la correspondencia, ni si ha viajado ya, y piensa seguir sin saberlo. Expediente cerrado con un leve rubor administrativo."
       },
       "reward": {
         "name": "Expediente actualizado",
